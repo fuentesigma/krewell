@@ -16,10 +16,11 @@ A bot conductor keeps picking sound modules at random (rotating sines, chaotic o
 
 ![krewell](krewell_scope.png "XY scope in action")
 
+```supercollider
 //
 //     ^ ^
 //   <(O_o)>
 //    ( . )
 // ----"-"------>>
 // jfuentesaguilar
-# krewell
+```
